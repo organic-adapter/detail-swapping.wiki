@@ -8,6 +8,25 @@ Sizing (in points):
 * 3: Medium ~0.5 sprint
 * 5: Large ~1 sprint
 
+* Phase 1.x
+  * 13 points ~ 1-3 sprints
+  * Target: June 13th 2022
+* Phase 2.x
+  * 20 points ~ 2-4 sprints
+  * Target: July 4th 2022
+* Phase 3.x
+  * 8 points ~ 1-2 sprints
+  * Target: July 11th 2022
+* Phase 4.x
+  * 12 points ~ 1-3 sprints
+  * Target: July 25th 2022
+* Phase 5.x
+  * 9 points ~ 1-2 sprints
+  * Target: August 1st 2022
+* Phase 6.x
+  * 8 points ~ 1-2 sprints
+  * Target: August 8th 2022
+
 # Phase 1.0
 ## Create opposing sides and selection commands
 Estimated size: 1
