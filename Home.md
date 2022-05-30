@@ -4,6 +4,8 @@ A quick exercise to highlight the benefits.
 
 We are going to create a "War Games (1983)" style game "Global Thermonuclear War" We will then swap out the UI and Data Layer at various points.
 
+See the [schedule](https://github.com/organic-adapter/detail-swapping/wiki/Schedule) for planned deliveries.
+
 # Phase 1.x
 We are going to focus on the business layer only and build out the game.
 
