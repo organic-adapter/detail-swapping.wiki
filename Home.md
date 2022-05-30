@@ -83,7 +83,17 @@ Standard Web API clients and servers.
 ## Phase 5.2
 Can an Event Bus save the day?
 
+# Phase 6.x
+See what happens when you don't do a security first application? How much harder is it to do that?
+
+## Phase 6.0
+Add security to console app. How would we detect a back door?
+
+## Phase 6.1
+Add OpenId to Web interfaces
+
 # Bonus Phases
+## How quickly can we seamlessly put this in the cloud?
 ## AI that can learn.
 ## AI that can play each other.
 ## AI that can beat a human.
