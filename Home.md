@@ -66,7 +66,13 @@ How do we get the AIs to interact with TCP/IP, Web API and the biggest challenge
 _If we've built a good UI, our human interface should be easy to interact with._
 
 # Phase 5.x
-How could we handle Load Balancing?
+How could we handle Load Balancing? 
+
+What sizes cripple the server?
+
+What sizes cripple the network?
+
+What are acceptable response times?
 
 ## Phase 5.0
 Standard TCP/IP clients and servers. 
