@@ -9,7 +9,6 @@ Sizing (in points):
 * 5: Large ~1 sprint
 
 # Phase 1.0
-Total estimated size 10 points
 ## Create opposing sides and selection commands
 Estimated size: 1
 
