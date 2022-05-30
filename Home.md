@@ -10,6 +10,7 @@ See the [schedule](https://github.com/organic-adapter/detail-swapping/wiki/Sched
 We are going to focus on the business layer only and build out the game.
 
 ## Phase 1.0
+Building out business layer of the game.
 * What language am I going to Use? 
   * C# (.NET Core)
 * How am I going to interact with the Business Layer? 
