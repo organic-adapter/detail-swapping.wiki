@@ -22,3 +22,8 @@ I decided to make an abstract InMemoryRepository. This took some extra time that
 I also refactored the name WarManager to GameManager.
 
 There is an engine smell so far in the country assignments. We might be able to put country assignments into an engine (since it's calculating versus coordinating).
+
+## Create missile types, subs and bombers
+Starting Day 2022-06-01.
+
+Projected time to work on this: 3-4 hours. This will be split across multiple days. I am accounting for context switching and cold starts. (during the weekday I can sometimes squeeze in 30 minutes-60 minutes per day)
