@@ -27,3 +27,11 @@ There is an engine smell so far in the country assignments. We might be able to 
 Starting Day 2022-06-01.
 
 Projected time to work on this: 3-4 hours. This will be split across multiple days. I am accounting for context switching and cold starts. (during the weekday I can sometimes squeeze in 30 minutes-60 minutes per day)
+
+Under Estimated: 1 hour in prior task.
+
+Actual so far: 2 hours.
+
+Notes 2022-06-02:
+*1 hour in, coding coding coding, happy as a clam* Wait a minute.......... I forgot geometry exist. How do I calculate distance without coordinates?
+I need to back track slightly to what SHOULD have been in the basic "world" designs was basic coordinates.
