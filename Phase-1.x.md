@@ -42,5 +42,14 @@ I chose to sacrifice historical accuracy (reduction in research) to craft the ge
 
 PUNTING: the hour of missile research into the future.
 
+Basic Movement Assumptions:
+Missiles and Air moving vehicles can move freely anywhere.
+
+We are going to assume all countries are approximately 50km in radius.
+
+We are going to ignore land moving vehicles, though they can fundamentally move. The purpose of these vehicles is to avoid getting taken out by conventional means. We are going to assume they are doing their jobs superbly.
+
+Water moving vehicles are going to only be able to move between "loitering" positions within the ocean and within 100km of a settlement of an ocean adjacent country.
+
 ## Creating Country Stats and Targeting Commands
 _prepping area_
