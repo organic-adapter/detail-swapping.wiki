@@ -41,3 +41,6 @@ Fun Fact: It is rather difficult to find a good algorithm to calculate distance.
 I chose to sacrifice historical accuracy (reduction in research) to craft the general idea. We can always go back and adjust the numbers once we have everything in place. This will be a good place to also test persisting missile stats and loading them rather than having hard coded C# definitions.
 
 PUNTING: the hour of missile research into the future.
+
+## Creating Country Stats and Targeting Commands
+_prepping area_
