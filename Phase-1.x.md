@@ -30,8 +30,10 @@ Projected time to work on this: 3-4 hours. This will be split across multiple da
 
 Under Estimated: 1 hour in prior task.
 
-Actual so far: 2 hours.
+Actual so far: 3 hours.
 
 Notes 2022-06-02:
 *1 hour in, coding coding coding, happy as a clam* Wait a minute.......... I forgot geometry exist. How do I calculate distance without coordinates?
 I need to back track slightly to what SHOULD have been in the basic "world" designs was basic coordinates.
+
+Fun Fact: It is rather difficult to find a good algorithm to calculate distance. They all have slightly different rounding issues.
