@@ -52,4 +52,10 @@ We are going to ignore land moving vehicles, though they can fundamentally move.
 Water moving vehicles are going to only be able to move between "loitering" positions within the ocean and within 100km of a settlement of an ocean adjacent country.
 
 ## Creating Country Stats and Targeting Commands
-_prepping area_
+For us to get any flavor, we need to have the concept of statistics and values based on those statistics.
+
+We will only prioritize the following:
+* Civilian Population
+* Military Power
+* Industrial Output
+* Food Output
