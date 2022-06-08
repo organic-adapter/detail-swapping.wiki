@@ -66,3 +66,5 @@ Starting Day 2022-06-07.
 Projected time to work on this: 3-4 hours.
 
 The scale of testing allowed me to create xUnit and MSTest equivalents in minutes. Most of the work will be going to the file resources/repositories.
+
+I have decided to focus on JsonFile resources. We will only have a RootPath in the configuration for now.
