@@ -22,7 +22,7 @@ Building out business layer of the game.
   * _My current hypothesis is, I will be faster in VS versus VSC. The portability of VSC though I'll test in a later phase or different project._
 
 ## Phase 1.1
-Since we're using unit tests, let's do a comparison between NUnit, XUnit and MSUnit. We are going to create tests in XUnit and MSUnit
+Since we're using unit tests, let's do a comparison between NUnit, XUnit and MSUnit. We are going to create tests in xUnit and MSTest
 
 ## Phase 1.2
 Let's add data layer that can persist information and load previous saves. 
