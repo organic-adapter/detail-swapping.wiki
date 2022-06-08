@@ -30,10 +30,10 @@ Projected time to work on this: 3-4 hours. This will be split across multiple da
 
 Under Estimated: 1 hour in prior task.
 
-Actual so far: 3.5 hours.
+Actual so far: 5 hours.
 
 Notes 2022-06-02:
-*1 hour in, coding coding coding, happy as a clam* Wait a minute.......... I forgot geometry exist. How do I calculate distance without coordinates?
+*1 hour in, coding coding coding, happy as a clam* Wait a minute.......... I forgot geometry exists. How do I calculate distance without coordinates?
 I need to back track slightly to what SHOULD have been in the basic "world" designs was basic coordinates.
 
 Fun Fact: It is rather difficult to find a good algorithm to calculate distance. They all have slightly different rounding issues.
@@ -59,3 +59,10 @@ We will only prioritize the following:
 * Military Power
 * Industrial Output
 * Food Output
+
+# Phase 1.1 & 1.2
+Starting Day 2022-06-07.
+
+Projected time to work on this: 3-4 hours.
+
+The scale of testing allowed me to create xUnit and MSTest equivalents in minutes. Most of the work will be going to the file resources/repositories.
