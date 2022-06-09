@@ -72,3 +72,7 @@ I have decided to focus on JsonFile resources. We will only have a RootPath in t
 I found a csv of city lat & lng from Pareto Software, LLC, the owner of Simplemaps.com. Easy enough to convert to JSON.
 
 I will use AutoMapper to map between that version and the contract for the business layer.
+
+An important copyright note _The Customer may not publicly redistribute the Database without prior written permission. Customers can transfer their license to a third-party, at the sole discretion of the Provider, by submitting a request via email._
+
+As such I will be adding the file in the .gitignore to prevent it from getting checked in (even though this is the free version) best to keep our nose clean 😄.
