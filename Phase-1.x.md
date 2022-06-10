@@ -1,3 +1,16 @@
+# Reflections
+## Design and Estimations
+This is why precision vs accuracy matters
+* Point estimate accuracy: Spot on.
+* Projected time accuracy: Off by 3.5 hours.
+
+Overruns in time estimates came from a design miss. Granted this was not an exercise in design a critical feature was missed. __Geography__.
+
+## Comments on Current implementation
+One of the knowns going into the project was, as you scale up the number of cities (Settlements) and Missile Delivery Systems (MDS) it takes longer to calculate distances and the best arrangement of MDS firing against what City. At minimum it would be some sort of O(n^2) or close to it O(n * m).
+
+The Simulator Unit test takes 2 minutes to do a rudimentary calculation of +43000 cities and +43000 Silo's firing SRMs with a range of 1800km.
+
 # Phase 1.0
 ## Create opposing sides and selection commands
 Starting Day 2022-05-30. 
@@ -65,7 +78,7 @@ Starting Day 2022-06-07.
 
 Projected time to work on this: 3-4 hours.
 
-Actual: 4 hours
+Actual: 6 hours
 
 The scale of testing allowed me to create xUnit and MSTest equivalents in minutes. Most of the work will be going to the file resources/repositories.
 
