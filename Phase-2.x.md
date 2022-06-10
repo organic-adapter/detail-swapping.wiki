@@ -14,4 +14,5 @@ We are going to build:
   * Basic commands to select a player.
   * We will have to extend the GameManager to account for a single player experience.
   * It will only display the top 100 targets based on population.
-  * We will only allow 2 primary targets, 4 secondary targets and 8 tertiary targets.
+  * We will only allow 2 primary targets, 3 secondary targets and 4 tertiary targets.
+    * _If you've ever had to fill out by hand +20000 lines, you'll understand the need to limit the number of entries._
