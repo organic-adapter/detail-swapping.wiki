@@ -11,6 +11,8 @@ One of the knowns going into the project was, as you scale up the number of citi
 
 The Simulator Unit test takes 2 minutes to do a rudimentary calculation of +43000 cities and +43000 Silo's firing SRMs with a range of 1800km.
 
+__Onto phase 2__
+
 # Phase 1.0
 ## Create opposing sides and selection commands
 Starting Day 2022-05-30. 
