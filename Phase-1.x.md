@@ -65,6 +65,8 @@ Starting Day 2022-06-07.
 
 Projected time to work on this: 3-4 hours.
 
+Actual: 4 hours
+
 The scale of testing allowed me to create xUnit and MSTest equivalents in minutes. Most of the work will be going to the file resources/repositories.
 
 I have decided to focus on JsonFile resources. We will only have a RootPath in the configuration for now.
@@ -76,3 +78,8 @@ I will use AutoMapper to map between that version and the contract for the busin
 An important copyright note _The Customer may not publicly redistribute the Database without prior written permission. Customers can transfer their license to a third-party, at the sole discretion of the Provider, by submitting a request via email._
 
 As such I will be adding the file in the .gitignore to prevent it from getting checked in (even though this is the free version) best to keep our nose clean 😄.
+
+Some design changes:
+* I did an AutoMapper no-no by not setting up a default constructor. Created a resolver instead.
+* It ended up being easier to set up Moq + Dependency Injection in the simulator unit test to set up the AutoMapper profiles.
+* Created a WorldFactory to inject into the GameManager so we could control how we create worlds.
