@@ -1,0 +1,17 @@
+# Phase 2.0
+This will be my first experience with the new C# 10 console template. ... Learning ... Learning ... Done ... 8910ms
+
+Interesting idea. I have no strong opinions one way or the other at the moment. I may have opinions after. We are not going to go full Joshua. We'll save that to just before the robot revolution.
+
+Projected time to work on this: 3-4 hours.
+
+We are going to build:
+* LOGON
+  * List Games
+  * Authorization
+* Unauthorized Screen
+* GLOBAL THERMONUCLEAR WAR
+  * Basic commands to select a player.
+  * We will have to extend the GameManager to account for a single player experience.
+  * It will only display the top 100 targets based on population.
+  * We will only allow 2 primary targets, 4 secondary targets and 8 tertiary targets.
