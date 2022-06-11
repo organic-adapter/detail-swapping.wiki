@@ -26,4 +26,16 @@ Off hand I'm not seeing a way for the new Console templates to switch to an asyn
 The UI doesn't indicate if it's a primary, secondary or tertiary target. Not sure we care at this point since we are not really using those concepts in our target assignments yet.
 
 ## CLI Graphics
+Actual: 3 hours.
+
 I've been looking into it. ASCII graphics won't be very useful since it'll just be ASCII art. Instead we should do a damage readout after the impacts have resolved.
+
+### Comments
+We reduced scope in this area. The original estimate of 5 points is no longer valid.
+
+# Pre-Phase 2.1
+We introduced a lot of new ideas, but we didn't extend any of the unit tests. Let's slow down and take the time to get more coverage.
+
+I also see some cheap refactors (such as TargetingEngine should be called TargetingCalculator)
+
+# Phase 2.1
