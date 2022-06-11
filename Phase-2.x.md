@@ -5,6 +5,8 @@ Interesting idea. I have no strong opinions one way or the other at the moment. 
 
 Projected time to work on this: 3-4 hours.
 
+Actual time: 3 hours.
+
 We are going to build:
 * LOGON
   * List Games
@@ -16,3 +18,6 @@ We are going to build:
   * It will only display the top 100 targets based on population.
   * We will only allow 2 primary targets, 3 secondary targets and 4 tertiary targets.
     * _If you've ever had to fill out by hand +20000 lines, you'll understand the need to limit the number of entries._
+
+## Comments
+The UI doesn't indicate if it's a primary, secondary or tertiary target. Not sure we care at this point since we are not really using those concepts in our target assignments yet.
