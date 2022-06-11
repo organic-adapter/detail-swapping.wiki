@@ -1,4 +1,5 @@
 # Phase 2.0
+## CLI Commands and Help
 This will be my first experience with the new C# 10 console template. ... Learning ... Learning ... Done ... 8910ms
 
 Interesting idea. I have no strong opinions one way or the other at the moment. I may have opinions after. We are not going to go full Joshua. We'll save that to just before the robot revolution.
@@ -19,5 +20,8 @@ We are going to build:
   * We will only allow 2 primary targets, 3 secondary targets and 4 tertiary targets.
     * _If you've ever had to fill out by hand +20000 lines, you'll understand the need to limit the number of entries._
 
-## Comments
+### Comments
 The UI doesn't indicate if it's a primary, secondary or tertiary target. Not sure we care at this point since we are not really using those concepts in our target assignments yet.
+
+## CLI Graphics
+I've been looking into it. ASCII graphics won't be very useful since it'll just be ASCII art. Instead we should do a damage readout after the impacts have resolved.
