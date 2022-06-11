@@ -21,6 +21,8 @@ We are going to build:
     * _If you've ever had to fill out by hand +20000 lines, you'll understand the need to limit the number of entries._
 
 ### Comments
+Off hand I'm not seeing a way for the new Console templates to switch to an async Main. I'll need to dig a little deeper.
+
 The UI doesn't indicate if it's a primary, secondary or tertiary target. Not sure we care at this point since we are not really using those concepts in our target assignments yet.
 
 ## CLI Graphics
