@@ -3,7 +3,7 @@ By Popular demand we are going to increase the scope of certain Phases.
 1. Azure B2C is free. We are going to show how to connect the MVC and Web API pieces to Azure B2C and how to use the tokens in the Front end frameworks.
   1. This will be a good demonstration of identity providers, claims etc. and how swapping them out can be difficult versus easy.
 1. Azure App Configuration is free. We are going to show how centrally connected configurations are extremely power.
-  1. As a side note: I need to demonstrate the various ways to NOT put secrets in code (that seems to be a basic issue still very prolific)
+  1. As a side note: I need to demonstrate the various ways to NOT put secrets in code (this basic issue seems to still be very prolific)
 1. For paid Azure services:
   1. Event Grid: We are only going to wire up some SDKs, test APIs set a budget then let her rip! It's pretty cheap in general (I doubt we'll exceed the budget)
   1. Web Apps and Functions: These are very expensive. The free versions are just for playing around (if I recall they cease to be free after a while. We will need to do a bit more research on pricing). There's not much to show here except the following:
