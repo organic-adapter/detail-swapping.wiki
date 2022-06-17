@@ -11,5 +11,5 @@ By Popular demand we are going to increase the scope of certain Phases.
     * For new frameworks, your proof of concepts ALWAYS need to be in the cloud.
     * Depending on the template you use, you cannot modify the firewalls. Many architecture mistakes were made by former teams who didn't do their research and tried to do custom TCP/IP connections between Web Apps.
     * In 2019 & 2020 during one of our projects we found out the hosts used HTTP/2 but the VMs used HTTP/1 (this matters for things like GRPC).
-    * __Going to stress it again, learn from our mistakes. ALWAYS test in the cloud first before you adopt a framework. It'll save you months of rework.__
+    * __Going to stress it again... learn from our mistakes. ALWAYS test in the cloud first before you adopt a framework. It'll save you months of rework.__
  
