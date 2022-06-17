@@ -31,6 +31,10 @@ By this point we will have polished the Business Layer and all of the game mecha
 We'll first focus on a classic console inspired by the movie.
 
 ## Phase 2.1
+We are going to shift the schedule around. Popular demand seems to want to see Web APIs first as microservices.
+
+Though we can wire up a Web API, we do not have the high level of persistence needed for the Restful calls to work properly. However, it is the perfect time to show how different UIs can inject different Data Layer abstractions to achieve different behavior.
+***
 Let's create a basic MVC Razor HTML classic console style.
 
 ## Phase 2.2
